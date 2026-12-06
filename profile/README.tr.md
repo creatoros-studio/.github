@@ -11,8 +11,7 @@
 <p>
   <a href="https://www.kidiman.com">Website</a> ·
   <a href="https://www.linkedin.com/in/yigitardakidiman">LinkedIn</a> ·
-  <a href="https://www.instagram.com/codewithkidiman">Instagram</a> ·
-  <a href="https://gitfetch.kidiman.com/">GitFetch</a>
+  <a href="https://www.instagram.com/codewithkidiman">Instagram</a>
 </p>
 
 </div>
